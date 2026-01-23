@@ -25,8 +25,8 @@ Bemærk at ændringer i andre filer automatisk vil blive overskrevet.
 | Bear Market | *Bear Market* | En periode med faldende priser for et bestemt aktiv, ofte med 20% eller mere fra en nylig højde. |  |
 | Bekræftelse | *Confirmation* | En proces, hvor en transaktion gennemgår validering og tilføjes til blokkæden. |  |
 | Betalingsmiddel | *Medium of exchange* | Den vare der bruges til at bytte for varer og tjenester, dvs. typisk penge. |  |
-| Bevis-for-arbejde | *Proof-of-Work (PoW)* | En metode i en blokkæde til at forhindre spam og cyberangreb ved at kræve, at brugere udfører nogle beregninger. Bevis-for-arbejde er med til at skabe Bitcoin's sikkerhed. |  |
-| Bevis-for-indsats | *Proof-of-Stake (PoS)* | En konsensusmekanisme, hvor blokproducenter er valgt baseret på deres andel af en kryptovaluta. |  |
+| Bevis-på-arbejde | *Proof-of-Work (PoW)* | En metode i en blokkæde til at forhindre spam og cyberangreb ved at kræve, at brugere udfører nogle beregninger. Bevis-på-arbejde er med til at skabe Bitcoin's sikkerhed. |  |
+| Bevis-på-indsats | *Proof-of-Stake (PoS)* | En konsensusmekanisme, hvor blokproducenter er valgt baseret på deres andel af en kryptovaluta. |  |
 | Bitcoin | *Bitcoin* | Den første decentraliserede kryptovaluta, oprettet i 2009 af en anonym person eller gruppe under pseudonymet Satoshi Nakamoto. |  |
 | Bitcoin hvidbog | *Bitcoin White Paper* | Et teknisk dokument skrevet af Satoshi Nakamoto i 2008, der introducerede konceptet og teknologien bag Bitcoin. | [Bitcoins hvidbog (engelsk)](https://bitcoin.org/bitcoin.pdf) |
 | Bitcoinmaksimalist | *Bitcoin maximalist* | En person, der stærkt tror på, at Bitcoin er overlegen sammenlignet med andre kryptovalutaer. Kendte bitcoinmaksimalister inkluderer bla. Saifedean Ammous, Max Keiser, og Giacomo Zucco. |  |
@@ -83,7 +83,7 @@ Bemærk at ændringer i andre filer automatisk vil blive overskrevet.
 | Krigen om bitcoins uforanderlighed | *Block Size War* | En kontrovers indenfor Bitcoin-samfundet vedrørende, hvor store blokke i blokkæden bør være og hvorvidt Bitcoin kan ændres. |  |
 | Kryptografi | *Cryptography* | Videnskaben om at sikre kommunikation og information mod uønsket adgang. Kryptografi gør det muligt at omdanne almindelig tekst til krypteret tekst og tilbage igen, og den er fundamentet for sikkerheden i Bitcoin. |  |
 | Lag 2 | *Layer 2* | En sekundær teknologi eller protokol, der er bygget oven på en eksisterende blokkæde for at øge dens kapacitet eller funktioner. Et eksempel er Lightning netværket. |  |
-| Lightning netværket | *Lightning network* | En løsning der bygger ovenpå Bitcoin designet til at øge skalerbarheden og hastigheden af Bitcointransaktioner. | [Information om Lightning netværket på enogtyve.org](https://www.enogtyve.org/bitcoin-lightning/) |
+| Lightning-netværket | *Lightning network* | En løsning der bygger ovenpå Bitcoin designet til at øge skalerbarheden og hastigheden af Bitcointransaktioner. | [Information om Lightning netværket på enogtyve.org](https://www.enogtyve.org/bitcoin-lightning/) |
 | Lovligt betalingsmiddel | *Legal tender* | Penge, som ifølge lov skal accepteres som betaling for gæld og bruges til at betale skatter. |  |
 | Margin | *Margin* | Beløbet af lånte midler, der bruges til at købe eller handle aktiver, hvilket øger både potentiel gevinst og potentiel tab. |  |
 | Marginal nytteværdi | *Marginal utility* | Den værdi en person tillægger at forbruge en ekstra enhed af noget. De fleste vil værdisætte det første og det syvende stykke kage forskelligt. |  |
