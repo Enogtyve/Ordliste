@@ -119,7 +119,7 @@
   {
     "Term": "Tegnebog",
     "English": "Wallet",
-    "Description": "En digital tegnebog, hvor brugere opbevarer deres Bitcoin.",
+    "Description": "Et program eller en enhed, der opbevarer dine nøgler. Selve dine bitcoin ligger ikke i tegnebogen, men er registreret på blokkæden, og nøglerne bestemmer, hvem der kan bruge dem.",
     "Links": [
     ]
   },
