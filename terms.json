@@ -866,5 +866,334 @@
     "Description": "Et Nash Equilibrium er et koncept inden for spilteori, der henviser til en situation, hvor ingen spiller kan opnå en fordel ved at ændre deres strategi. I forbindelse med valg af værdilager betyder at opnå en Nash Equilibrium, at samfundet er konvergeret omkring et enkelt værdilager, hvilket i høj grad letter handel og arbejdsdeling. Sjovt faktum: Bitcoin refereres ofte som et eksempel på en Nash Equilibrium, da det er blevet den dominerende kryptovaluta på grund af dets opfattede værdi og udbredt adoption.",
     "Links": [
     ]
+  },
+  {
+    "Term": "Hård forgrening",
+    "English": "Hard fork",
+    "Description": "En ændring af Bitcoins regler, som ikke er bagudkompatibel: knudepunkter, der ikke opgraderer, afviser de nye blokke. Hvis ikke alle opgraderer, deles kæden i to.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Blød forgrening",
+    "English": "Soft fork",
+    "Description": "En bagudkompatibel stramning af Bitcoins regler: nye blokke er stadig gyldige for knudepunkter, der ikke har opgraderet. SegWit og Taproot blev indført som bløde forgreninger.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Skabelsesblokken",
+    "English": "Genesis block",
+    "Description": "Den første blok i Bitcoins blokkæde (blok 0), skabt af Satoshi Nakamoto den 3. januar 2009.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Tidskæde",
+    "English": "Timechain",
+    "Description": "Satoshi Nakamotos oprindelige betegnelse for blokkæden. Ordet understreger, at blokkæden er et tidsstempel, der fastlægger rækkefølgen af transaktioner.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Adskilt vidne",
+    "English": "Segregated Witness (SegWit)",
+    "Description": "En opgradering af Bitcoin fra 2017, indført som blød forgrening, der flytter signaturdata (vidnet) ud af den del af transaktionen, der bestemmer dens ID. Det løste problemet med ændrede transaktions-ID'er og gjorde Lightning-netværket muligt.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Taproot",
+    "English": "Taproot",
+    "Description": "En opgradering af Bitcoin fra 2021, indført som blød forgrening, med Schnorr-signaturer. Den gør komplekse betingelser som multisignatur billigere og mere private, fordi de kan ligne almindelige betalinger.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Minedriftspulje",
+    "English": "Mining pool",
+    "Description": "En gruppe minedrivere, der samler deres beregningskraft og deler belønningen efter, hvor meget arbejde hver har bidraget med. Det giver en mere jævn indtægt.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Hashrate",
+    "English": "Hash rate",
+    "Description": "Den samlede beregningskraft i Bitcoin-netværket, målt i antal hashes pr. sekund. En høj hashrate gør det dyrere at angribe netværket.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Beregningskraft",
+    "English": "Computing power",
+    "Description": "Den mængde beregninger, en computer eller et netværk kan udføre. I Bitcoin bestemmer andelen af beregningskraften, hvor stor en chance en minedriver har for at finde den næste blok.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Nonce",
+    "English": "Nonce",
+    "Description": "Et tal i blokhovedet, som minedrivere ændrer igen og igen, indtil blokkens hash er lav nok til at opfylde sværhedskravet.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Coinbase-transaktion",
+    "English": "Coinbase transaction",
+    "Description": "Den første transaktion i hver blok, hvor minedriveren udbetaler bloktilskuddet og gebyrerne til sig selv. Har intet med børsen Coinbase at gøre.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Tidslås",
+    "English": "Timelock",
+    "Description": "En betingelse, der gør, at bitcoin først kan bruges efter et bestemt tidspunkt eller en bestemt blokhøjde. Bruges bl.a. i Lightning-netværket og arveplaner.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Hashlås",
+    "English": "Hashlock",
+    "Description": "En betingelse, der gør, at bitcoin kun kan bruges af den, der kender en hemmelig værdi, hvis hash er kendt. Sammen med tidslåse gør hashlåse det muligt at sende betalinger gennem flere led i Lightning-netværket.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Udstedelsesplan",
+    "English": "Issuance schedule",
+    "Description": "Den faste og kendte plan for, hvor mange nye bitcoin der skabes over tid. Bloktilskuddet halveres hver 210.000 blokke, så der aldrig bliver mere end 21 millioner bitcoin.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Coinjoin",
+    "English": "CoinJoin",
+    "Description": "En metode, hvor flere brugere samler deres betalinger i én fælles transaktion, så det bliver svært at se, hvilket input der hører til hvilket output. Det øger privatlivet.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Altcoin",
+    "English": "Altcoin",
+    "Description": "En anden kryptovaluta end Bitcoin. Forkortelse for \"alternative coin\".",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Fastkurskrypto",
+    "English": "Stablecoin",
+    "Description": "En token, hvis værdi er bundet til en anden valuta, typisk den amerikanske dollar, og som udstedes af en central part. Kaldes også stablecoin.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Bitcoiner",
+    "English": "Bitcoiner",
+    "Description": "En person, der bruger, sparer i eller arbejder med Bitcoin og ofte går ind for dens idéer om sunde penge og selvforvaring.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Hodl",
+    "English": "HODL",
+    "Description": "At beholde sine bitcoin på lang sigt i stedet for at sælge dem. Ordet stammer fra en stavefejl af \"hold\" i et forumindlæg fra 2013.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "KYC",
+    "English": "Know Your Customer (KYC)",
+    "Description": "Krav om, at finansielle virksomheder skal identificere deres kunder, f.eks. med pas og adresse. Hører sammen med reglerne om anti-hvidvaskning.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Adgangsfrase",
+    "English": "Passphrase",
+    "Description": "Et valgfrit ekstra ord eller en sætning, der lægges til gendannelsesordene. Med en anden adgangsfrase får man en helt anden tegnebog, så den beskytter mod, at nogen finder ens gendannelsesord.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Udvidet offentlig nøgle",
+    "English": "Extended public key (xpub)",
+    "Description": "En offentlig nøgle, som alle tegnebogens adresser kan udledes af. Den kan bruges til at se saldo og modtage betalinger, men ikke til at bruge bitcoin. Den bør holdes privat, fordi den afslører hele tegnebogens historik.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Ombyttelighed",
+    "English": "Fungibility",
+    "Description": "Egenskaben, at hver enhed af et gode kan erstattes af en anden enhed af samme slags. En krone er lige så god som en anden krone. Gode penge skal være ombyttelige.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Varepenge",
+    "English": "Commodity money",
+    "Description": "Penge, der består af en vare med værdi i sig selv, f.eks. guld, sølv eller salt.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Repræsentative penge",
+    "English": "Representative money",
+    "Description": "Penge, der er et krav på noget andet, f.eks. pengesedler, der kunne indløses i guld.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Svage penge",
+    "English": "Soft money",
+    "Description": "Penge, hvis mængde er let at øge, og som derfor mister købekraft over tid. Det modsatte af stærke penge.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Fiatstandard",
+    "English": "Fiat standard",
+    "Description": "Et pengesystem, hvor pengene er fiatpenge uden binding til guld eller andre varer. Verden har været på en fiatstandard siden 1971.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Seddelpresse",
+    "English": "Printing press",
+    "Description": "Bruges i overført betydning om, at en centralbank skaber nye penge. I dag sker det mest digitalt.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Falskmøntneri",
+    "English": "Counterfeiting",
+    "Description": "At fremstille falske penge. Bruges i den østrigske skole også om, at stat eller banker skaber penge uden dækning.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Seigniorage",
+    "English": "Seigniorage",
+    "Description": "Den fortjeneste, udstederen af penge får, fordi pengene er mere værd end det koster at fremstille dem. Historisk var det møntherrens indtægt ved at præge mønter.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Kvantitativ lempelse",
+    "English": "Quantitative easing (QE)",
+    "Description": "En pengepolitik, hvor centralbanken skaber nye penge og køber obligationer og andre aktiver for at presse renten ned.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Kvantitativ stramning",
+    "English": "Quantitative tightening (QT)",
+    "Description": "Det modsatte af kvantitativ lempelse: centralbanken mindsker sin beholdning af obligationer og trækker dermed penge ud af økonomien.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Pengemultiplikatoreffekt",
+    "English": "Money multiplier effect",
+    "Description": "Den måde, hvorpå banker i et brøkreservebankvæsen skaber nye penge ved at låne indlån ud igen, så pengemængden bliver et multiplum af basispengene.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Bankstormløb",
+    "English": "Bank run",
+    "Description": "Når mange kunder samtidig forsøger at hæve deres indskud, fordi de frygter, at banken ikke kan betale. En bank med brøkreserve kan ikke udbetale alle på én gang.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Fri bankvirksomhed",
+    "English": "Free banking",
+    "Description": "Et system, hvor banker frit kan udstede deres egne sedler og konkurrere uden en centralbank eller statslig regulering af pengemængden.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Redningspakke",
+    "English": "Bailout",
+    "Description": "Når stat eller centralbank redder banker eller virksomheder fra konkurs med offentlige penge eller nyskabte penge.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Inflation",
+    "English": "Inflation",
+    "Description": "En stigning i pengemængden. I daglig tale bruges ordet om de stigende priser, der følger heraf. Den østrigske skole lægger vægt på den første betydning.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Deflation",
+    "English": "Deflation",
+    "Description": "Et fald i pengemængden eller i det generelle prisniveau. Faldende priser på grund af øget produktion ses af den østrigske skole som naturligt og godt.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Forbrugerprisindeks",
+    "English": "Consumer Price Index (CPI)",
+    "Description": "Et indeks, der måler udviklingen i priserne på en kurv af varer og tjenester, som en typisk husstand køber. Bruges officielt til at måle inflation.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Praxeologi",
+    "English": "Praxeology",
+    "Description": "Læren om menneskelig handling, som Ludwig von Mises udviklede som grundlag for den østrigske skole. Den udleder økonomiske love logisk ud fra, at mennesker handler målrettet.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Subjektiv værditeori",
+    "English": "Subjective theory of value",
+    "Description": "Teorien om, at et godes værdi ikke ligger i godet selv eller i arbejdet bag det, men i den enkeltes vurdering af, hvor nyttigt det er for ham.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Arbejdsdeling",
+    "English": "Division of labour",
+    "Description": "At mennesker specialiserer sig i forskellige opgaver og bytter med hinanden. Det øger produktiviteten og forudsætter gode penge.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Keynesiansk økonomi",
+    "English": "Keynesian economics",
+    "Description": "En økonomisk retning efter John Maynard Keynes, der mener, at staten og centralbanken skal styre efterspørgslen med offentligt forbrug og lave renter. Den østrigske skole er stærkt kritisk over for den.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Moderne monetær teori",
+    "English": "Modern Monetary Theory (MMT)",
+    "Description": "En teori om, at en stat, der udsteder sin egen valuta, ikke kan gå fallit og kan finansiere sit forbrug ved at skabe penge, så længe inflationen holdes nede.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Phillipskurven",
+    "English": "Phillips curve",
+    "Description": "En påstået sammenhæng mellem lav arbejdsløshed og høj inflation. Sammenhængen brød sammen i 1970'erne, hvor begge dele var høje på samme tid.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Moralsk fare",
+    "English": "Moral hazard",
+    "Description": "Når nogen tager større risici, fordi andre bærer omkostningerne, hvis det går galt, f.eks. banker, der forventer en redningspakke.",
+    "Links": [
+    ]
+  },
+  {
+    "Term": "Schelling-punkt",
+    "English": "Schelling point",
+    "Description": "En løsning, som folk vælger uden at aftale det, fordi den virker naturlig for alle. Bitcoin kaldes et Schelling-punkt for digitale penge.",
+    "Links": [
+    ]
   }
 ]
