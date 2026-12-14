@@ -3,211 +3,266 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Danske Bitcoin begreber og ord</title>
+    <title>Ordliste – danske Bitcoin-begreber og ord | Enogtyve</title>
+    <meta name="description" content="Søgbar ordliste med danske Bitcoin- og økonomibegreber, deres engelske navne og korte forklaringer. Vedligeholdt af Enogtyve.org.">
+    <link rel="icon" type="image/png" href="https://enogtyve.org/favicon.png">
     <style>
+        /* Farver og typografi følger enogtyve.org */
+        :root {
+            --background: #222222;
+            --background-alt: #000000;
+            --background-card: #2a2a2a;
+            --background-nav: #1a1a1a;
+            --border: #404040;
+            --primary: #f7931a;
+            --primary-dark: #d67d15;
+            --text: #e0e0e0;
+            --text-muted: #c4c4c4;
+            --text-light: #adadad;
+            --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        }
+
+        * { box-sizing: border-box; }
+
+        html { scroll-padding-top: 130px; }
+
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
             margin: 0;
-            padding: 20px;
+            background: var(--background);
+            color: var(--text);
+            font-family: var(--font-mono);
+            font-size: 15px;
+            line-height: 1.6;
         }
 
-        input {
-            padding: 10px;
-            font-size: 16px;
-            border-radius: 5px;
-            border: 1px solid #ccc;
-            width: 100%;
-            margin-bottom: 20px;
-            box-sizing: border-box;
+        a { color: var(--primary); text-decoration: none; }
+        a:hover { color: var(--primary-dark); text-decoration: underline; }
+
+        .container { max-width: 1168px; margin: 0 auto; padding: 0 24px; }
+
+        /* Header */
+        .site-header { background: var(--background-alt); border-bottom: 2px solid var(--primary); }
+        .site-header .container { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 20px; padding-bottom: 20px; }
+        .site-header img { height: 48px; width: auto; display: block; }
+        .header-link { border: 1px solid var(--primary-dark); color: var(--primary); padding: 6px 12px; border-radius: 4px; font-size: 13px; font-weight: 700; white-space: nowrap; }
+        .header-link:hover { background: rgba(247, 147, 26, .12); text-decoration: none; }
+
+        /* Intro */
+        .intro { padding-top: 32px; padding-bottom: 16px; }
+        h1 { color: var(--primary); text-transform: uppercase; font-size: 28px; line-height: 1.2; margin: 0 0 12px; letter-spacing: .02em; }
+        .intro p { color: var(--text-muted); margin: 0 0 6px; max-width: 760px; }
+
+        /* Søgning (sticky) */
+        .toolbar { position: sticky; top: 0; z-index: 10; background: var(--background); padding: 12px 0; border-bottom: 1px solid var(--border); }
+        .search-row { display: flex; gap: 12px; align-items: center; }
+        #filterInput {
+            flex: 1; padding: 12px 16px; font: inherit; font-size: 16px;
+            color: var(--text); background: var(--background-card);
+            border: 1px solid var(--border); border-radius: 6px; outline: none;
         }
+        #filterInput:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(247, 147, 26, .2); }
+        #filterInput::placeholder { color: var(--text-light); }
+        #count { color: var(--text-light); font-size: 13px; white-space: nowrap; }
+        .letters { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 10px; }
+        .letters a { min-width: 28px; text-align: center; padding: 2px 6px; border-radius: 4px; background: var(--background-card); border: 1px solid var(--border); color: var(--text-muted); font-size: 13px; }
+        .letters a:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
 
-        table {
-            border-collapse: collapse;
-            background-color: #fff;
-            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
-            width: 100%;
-            border-radius: 5px;
-            overflow: hidden;
+        /* Begreber */
+        main { padding: 16px 0 48px; }
+        .letter-heading { color: var(--primary); font-size: 20px; margin: 28px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--border); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
+        .term {
+            background: linear-gradient(135deg, rgba(247, 147, 26, .06), transparent 60%), var(--background-card);
+            border: 1px solid var(--border); border-radius: 8px; padding: 16px 18px;
+            transition: border-color .2s;
         }
+        .term:hover, .term:target { border-color: var(--primary-dark); }
+        .term h3 { margin: 0; font-size: 17px; color: #fff; }
+        .term h3 a { color: inherit; }
+        .term .en { color: var(--text-light); font-size: 13px; margin: 2px 0 10px; }
+        .term .en::before { content: "EN: "; color: var(--primary-dark); font-weight: 700; }
+        .term p { margin: 0; color: var(--text-muted); font-size: 14px; }
+        .term .links { margin-top: 10px; display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
+        .term .links a::before { content: "→ "; }
+        mark { background: rgba(247, 147, 26, .3); color: #fff; border-radius: 2px; padding: 0 1px; }
+        .hidden { display: none !important; }
+        #status { color: var(--text-muted); padding: 24px 0; }
 
-        th, td {
-            border: 1px solid #dddddd;
-            text-align: left;
-            padding: 12px;
-            font-size: 16px;
-        }
+        footer { border-top: 1px solid var(--border); background: var(--background-nav); color: var(--text-light); font-size: 13px; padding: 20px 0; }
 
-        th {
-            background-color: #2C3E50;
-            color: #ffffff;
-        }
-
-        tr:nth-child(even) {
-            background-color: #f2f2f2;
-        }
-
-        a {
-            text-decoration: none;
-            color: #3498DB;
-            transition: color 0.3s;
-        }
-
-        table a {
-            display: block;
-        }
-
-        a:not(:last-child) {
-            margin-bottom: 10px;
-        }
-
-        a:hover {
-            color: #2C3E50;
-        }
-
-        .highlight {
-            font-weight: bold;
-            color: #f2a900;
-        }
-
-        td:before {
-            font-weight: bold;
-        }
-
-
-        @media (max-width: 767px) {
-            table, thead, tbody, th, td, tr {
-                display: block;
-            }
-
-            /* Hide table headers */
-            thead tr {
-                position: absolute;
-                top: -9999px;
-                left: -9999px;
-            }
-
-            tr {
-                margin-bottom: 0.625em;
-            }
-
-            td {
-                /* Behave like columns */
-                border: none;
-                position: relative;
-                padding-left: 50%;
-            }
-
-            td:before {
-                /* Use `content` to insert data-label attribute */
-                position: absolute;
-                top: 6px;
-                left: 6px;
-                width: 45%;
-                padding-right: 10px;
-                white-space: nowrap;
-                content: attr(data-label);
-            }
+        @media (max-width: 600px) {
+            .site-header img { height: 36px; }
+            h1 { font-size: 22px; }
+            .grid { grid-template-columns: 1fr; }
+            .letters { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
+            #count { display: none; }
         }
     </style>
 </head>
 <body>
 
-<h1>Danske Bitcoin begreber og ord</h1>
+<header class="site-header">
+    <div class="container">
+        <a href="https://www.enogtyve.org/da/" aria-label="Enogtyve.org">
+            <img src="https://enogtyve.org/images/logos/enogtyve_logo.png" alt="Enogtyve" width="512" height="120">
+        </a>
+        <a class="header-link" href="https://github.com/Enogtyve/Ordliste" target="_blank" rel="noopener">Foreslå et ord</a>
+    </div>
+</header>
 
-<p dir="auto">Ordliste for Bitcoin- og økonomibegreber vedligeholdt af <a href="https://www.enogtyve.org" target="_blank">Enogtyve.org</a>.</p>
+<section class="intro"><div class="container">
+    <h1>Danske Bitcoin-begreber og ord</h1>
+    <p>Ordliste for Bitcoin- og økonomibegreber vedligeholdt af <a href="https://www.enogtyve.org" target="_blank" rel="noopener">Enogtyve.org</a>.</p>
+    <p>Forslag til forbedringer modtages med kyshånd på <a href="https://github.com/Enogtyve/Ordliste" target="_blank" rel="noopener">GitHub.com/Enogtyve/Ordliste</a>.</p>
+    </div>
+</section>
 
-<p dir="auto">Forslag til forbedringer modtages med kyshånd på <a href="https://github.com/Enogtyve/Ordliste" target="_blank">GitHub.com/Enogtyve/Ordliste</a>.</p>
-
-
-<div id="loadingMessage">Henter data...</div>
-
-<div id="main" style="display: none">
-    <input type="text" id="filterInput" placeholder="Søg..." onkeyup="filterTable()">
-
-    <table id="myTable">
-        <thead>
-        <tr>
-            <th>Begreb</th>
-            <th>På engelsk</th>
-            <th>Beskrivelse</th>
-            <th>Links</th>
-        </tr>
-        </thead>
-        <tbody>
-        </tbody>
-    </table>
+<div class="toolbar">
+    <div class="container">
+        <div class="search-row">
+            <input type="search" id="filterInput" placeholder="Søg på dansk eller engelsk…" aria-label="Søg i ordlisten" autocomplete="off">
+            <span id="count" aria-live="polite"></span>
+        </div>
+        <nav class="letters" id="letters" aria-label="Spring til bogstav"></nav>
+    </div>
 </div>
 
+<main class="container">
+    <div id="status">Henter ordlisten…</div>
+    <div id="list"></div>
+</main>
+
+<footer>
+    <div class="container">
+        Ordlisten er åben (MIT) og kan bruges frit. Data: <a href="terms.json">terms.json</a>.
+    </div>
+</footer>
+
 <script>
-    function populateTable(data) {
-        const tableBody = document.querySelector("#myTable tbody");
+    const collator = new Intl.Collator("da");
+    let items = [];
 
-        data.sort((a, b) => a.Term.localeCompare(b.Term))
+    function slug(s) {
+        return s.toLowerCase().replace(/æ/g, "ae").replace(/ø/g, "oe").replace(/å/g, "aa")
+            .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    }
 
+    function firstLetter(term) {
+        const c = term.charAt(0).toUpperCase();
+        return /[A-ZÆØÅ]/.test(c) ? c : "#";
+    }
+
+    // Sætter tekst og markerer søgeordet uden at bruge innerHTML med data.
+    function setHighlighted(el, text, query) {
+        el.textContent = "";
+        if (!query) { el.textContent = text; return; }
+        const lower = text.toLowerCase();
+        let i = 0, j;
+        while ((j = lower.indexOf(query, i)) !== -1) {
+            el.append(text.slice(i, j));
+            const m = document.createElement("mark");
+            m.textContent = text.slice(j, j + query.length);
+            el.append(m);
+            i = j + query.length;
+        }
+        el.append(text.slice(i));
+    }
+
+    function render(data) {
+        const list = document.getElementById("list");
+        const letters = document.getElementById("letters");
+        data.sort((a, b) => collator.compare(a.Term, b.Term));
+
+        const groups = new Map();
         data.forEach(item => {
-            const row = tableBody.insertRow();
-            row.insertCell().textContent = item.Term;
-            row.cells[0].setAttribute("data-label", "Begreb");
-
-            row.insertCell().textContent = item.English;
-            row.cells[1].setAttribute("data-label", "På engelsk");
-
-            row.insertCell().textContent = item.Description;
-            row.cells[2].setAttribute("data-label", "Beskrivelse");
-
-            if (item.Links.length > 0) {
-                const linksCell = row.insertCell();
-                linksCell.setAttribute("data-label", "Links");
-                item.Links.forEach(link => {
-                    const anchor = document.createElement("a");
-                    anchor.href = link.Href;
-                    anchor.textContent = link.Title;
-                    anchor.target = "_blank";
-                    linksCell.appendChild(anchor);
-                });
-            } else {
-                row.insertCell().textContent = "";
-            }
+            const l = firstLetter(item.Term);
+            if (!groups.has(l)) groups.set(l, []);
+            groups.get(l).push(item);
         });
-    }
-    function filterTable() {
-        const filter = document.getElementById("filterInput").value.toUpperCase();
-        const regex = new RegExp(`(${filter})`, 'gi');
-        const rows = document.querySelectorAll("#myTable tbody tr");
-        rows.forEach(row => {
-            const searchCells = [0, 1, 2]
-                .map(index => row.cells.item(index));
-            const matchingCells = searchCells
-                .map(cell => cell.textContent.toUpperCase())
-                .filter(text => text.indexOf(filter) > -1)
-                .length;
-            if (matchingCells > 0) {
-                row.style.display = "";
-            } else {
-                row.style.display = "none";
-            }
-            searchCells.forEach(cell => {
-                cell.innerHTML = cell.textContent.replace(regex, '<span class="highlight">$1</span>');
-            })
+
+        groups.forEach((group, letter) => {
+            const id = "bogstav-" + (letter === "#" ? "tal" : letter);
+            const nav = document.createElement("a");
+            nav.href = "#" + id;
+            nav.textContent = letter;
+            letters.append(nav);
+
+            const section = document.createElement("section");
+            const h2 = document.createElement("h2");
+            h2.className = "letter-heading";
+            h2.id = id;
+            h2.textContent = letter;
+            const grid = document.createElement("div");
+            grid.className = "grid";
+            section.append(h2, grid);
+
+            group.forEach(item => {
+                const card = document.createElement("article");
+                card.className = "term";
+                card.id = slug(item.Term);
+
+                const h3 = document.createElement("h3");
+                const a = document.createElement("a");
+                a.href = "#" + card.id;
+                h3.append(a);
+                const en = document.createElement("div");
+                en.className = "en";
+                const p = document.createElement("p");
+                card.append(h3, en, p);
+
+                if (item.Links && item.Links.length) {
+                    const links = document.createElement("div");
+                    links.className = "links";
+                    item.Links.forEach(link => {
+                        const l = document.createElement("a");
+                        l.href = link.Href;
+                        l.textContent = link.Title;
+                        l.target = "_blank";
+                        l.rel = "noopener";
+                        links.append(l);
+                    });
+                    card.append(links);
+                }
+                grid.append(card);
+                items.push({ item, card, section, title: a, en, p,
+                    haystack: (item.Term + "\n" + item.English + "\n" + item.Description).toLowerCase() });
+            });
+            list.append(section);
         });
+        filter();
     }
+
+    function filter() {
+        const q = document.getElementById("filterInput").value.trim().toLowerCase();
+        let shown = 0;
+        const visibleSections = new Set();
+        items.forEach(x => {
+            const match = !q || x.haystack.includes(q);
+            x.card.classList.toggle("hidden", !match);
+            setHighlighted(x.title, x.item.Term, match ? q : "");
+            setHighlighted(x.en, x.item.English, match ? q : "");
+            setHighlighted(x.p, x.item.Description, match ? q : "");
+            if (match) { shown++; visibleSections.add(x.section); }
+        });
+        items.forEach(x => x.section.classList.toggle("hidden", !visibleSections.has(x.section)));
+        document.getElementById("count").textContent = q ? `${shown} af ${items.length} begreber` : `${items.length} begreber`;
+        const status = document.getElementById("status");
+        status.textContent = shown ? "" : "Ingen begreber matcher søgningen.";
+        status.classList.toggle("hidden", shown > 0);
+    }
+
+    document.getElementById("filterInput").addEventListener("input", filter);
 
     fetch("terms.json")
         .then(response => {
-            if (!response.ok) {
-                throw new Error("Network response was not ok");
-            }
+            if (!response.ok) throw new Error("Network response was not ok");
             return response.json();
         })
-        .then(data => {
-            populateTable(data);
-            document.getElementById("loadingMessage").style.display = "none";
-            document.getElementById("main").style.display = "";
-        })
+        .then(render)
         .catch(error => {
             console.log("There was a problem with the fetch operation:", error.message);
-            document.getElementById("loadingMessage").textContent = "Kunne ikke hente dataen. Prøv igen.";
+            document.getElementById("status").textContent = "Kunne ikke hente ordlisten. Prøv igen.";
         });
 </script>
 </body>
