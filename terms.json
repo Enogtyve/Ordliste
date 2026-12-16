@@ -5,8 +5,8 @@
     "Description": "Et betalingsnetværk bygget oven på Bitcoin, hvor betalinger sendes hurtigt og billigt uden for blokkæden, mens Bitcoin bruges til den endelige afvikling.",
     "Links": [
       {
-        "Title": "Information om Lightning netværket på enogtyve.org",
-        "Href": "https://www.enogtyve.org/bitcoin-lightning/"
+        "Title": "Information om Lightning-netværket på enogtyve.org",
+        "Href": "https://enogtyve.org/da/laer-mere/lightning/"
       }
     ]
   },   
@@ -16,10 +16,6 @@
     "Description": "Nostr er en åben protokol, der ligesom Bitcoin bygger på par af offentlige og private nøgler. Nostr kan bl.a. bruges til at lave decentrale sociale medier, som ingen enkelt server eller virksomhed kontrollerer.",
     "Links": [
       {
-        "Title": "Information om Nostr på enogtyve.org",
-        "Href": "https://www.enogtyve.org/nostr/"
-      },
-      {
         "Title": "Nostr.com",
         "Href": "https://nostr.com/"
       }
@@ -28,7 +24,7 @@
   {
     "Term": "Blokkæde",
     "English": "Blockchain",
-    "Description": "En distribueret database, hvor Bitcoins transaktioner lagres i blokke, som er kædet sammen og transaktionerne kan derfor ikke senere ændres.",
+    "Description": "En distribueret database, hvor Bitcoins transaktioner lagres i blokke, som er kædet sammen, og transaktionerne kan derfor ikke senere ændres.",
     "Links": [
     ]
   },
@@ -49,7 +45,7 @@
   {
     "Term": "Minedrift",
     "English": "Mining",
-    "Description": "Processen hvor nye Bitcoins bliver skabt og transaktioner bliver bekræftet på netværket.",
+    "Description": "Processen, hvor nye bitcoin bliver skabt og transaktioner bliver bekræftet på netværket.",
     "Links": [
     ]
   },
@@ -98,12 +94,12 @@
   {
     "Term": "Halvering",
     "English": "Halving",
-    "Description": "En begivenhed i Bitcoin-netværket, hvor belønningen for minedrift halveres, hvilket sker omtrent hvert 4. år.",
+    "Description": "En begivenhed i Bitcoin-netværket, hvor bloktilskuddet halveres, hvilket sker omtrent hvert 4. år.",
     "Links": [
     ]
   },
   {
-    "Term": "Peer-to-peer netværk (P2P)",
+    "Term": "Peer-to-peer-netværk (P2P)",
     "English": "Peer-to-peer network",
     "Description": "Et decentraliseret netværk, hvor to parter kan interagere direkte uden en mellemliggende tredjepart.",
     "Links": [
@@ -112,7 +108,7 @@
   {
     "Term": "Offline opbevaring",
     "English": "Cold storage",
-    "Description": "En sikkerhedsmetode til opbevaring af Bitcoin offline, væk fra potentielle internettets trusler.",
+    "Description": "En sikkerhedsmetode til opbevaring af bitcoin offline, væk fra potentielle trusler fra internettet.",
     "Links": [
     ]
   },
@@ -145,7 +141,7 @@
     ]
   },
   {
-    "Term": "Østrigske Økonomiske Skole",
+    "Term": "Den østrigske skole",
     "English": "Austrian economics",
     "Description": "En skole inden for økonomisk tænkning, som vægter den individuelle aktørs rolle, tidspræference, og subjektiv værdi. Det er en skole, der ofte er kritisk over for centralbanker og interventionistisk økonomisk politik.",
     "Links": [
@@ -210,12 +206,12 @@
   {
     "Term": "Kontanter",
     "English": "Cash",
-    "Description": "Fysiske penge, såsom mønter og sedler, eller bitcoin der tillader direkte, peer-to-peer transaktioner uden behov for en mellemliggende part eller godkendelse. Dets brug er svær at censurere, da det ikke kræver en central autoritet.",
+    "Description": "Fysiske penge, såsom mønter og sedler, eller bitcoin, der tillader direkte peer-to-peer-transaktioner uden behov for en mellemliggende part eller godkendelse. Brugen af dem er svær at censurere, da den ikke kræver en central autoritet.",
     "Links": [
     ]
   },
   {
-    "Term": "Modstandsdygtig overfor censur",
+    "Term": "Modstandsdygtig over for censur",
     "English": "Censorship resistance",
     "Description": "Evnen for et system (f.eks. Bitcoin) til at fungere uden at blive forstyrret eller kontrolleret af en central autoritet.",
     "Links": [
@@ -244,7 +240,7 @@
   },
   {
     "Term": "Modpartsrisiko",
-    "English": "Counter-party risk",
+    "English": "Counterparty risk",
     "Description": "Risikoen for, at en af parterne i en finansiel transaktion vil misligholde eller ikke vil være i stand til at opfylde sine forpligtelser.",
     "Links": [
     ]
@@ -252,7 +248,7 @@
   {
     "Term": "Depotforvalter",
     "English": "Custodial service",
-    "Description": "Tjenester, hvor en tredjepart opbevarer og styrer aktiver (f.eks. Bitcoin) på vegne af en bruger. Dermed har brugeren ikke længere fuld kontrol over aktivet.",
+    "Description": "Tjenester, hvor en tredjepart opbevarer og styrer aktiver (f.eks. bitcoin) på vegne af en bruger. Dermed har brugeren ikke længere fuld kontrol over aktivet.",
     "Links": [
     ]
   },
@@ -456,7 +452,7 @@
   {
     "Term": "Værdipapirer",
     "English": "Securities",
-    "Description": "Finansielle instrumenter, der repræsenterer ejerskab (aktier), en gældsaftale (obligationer) eller ejerrettigheder (optioner).",
+    "Description": "Finansielle instrumenter, der repræsenterer ejerskab (aktier), en gældsaftale (obligationer) eller retten til at købe eller sælge noget til en fastsat pris (optioner).",
     "Links": [
     ]
   },
@@ -519,7 +515,7 @@
   {
     "Term": "Tegnebogsadresser",
     "English": "Wallet addresses",
-    "Description": "En adresse Bitcoin kan sendes til. Adressen er pseudonym og offentlig.",
+    "Description": "En adresse, som bitcoin kan sendes til. Adressen er pseudonym og offentlig.",
     "Links": [
     ]
   },
@@ -532,7 +528,7 @@
   },
   {
     "Term": "Anarko-kapitalisme",
-    "English": "Anarcho capitalism",
+    "English": "Anarcho-capitalism",
     "Description": "En politisk og økonomisk teori, der foreslår afskaffelse af centraliserede stater til fordel for selvstyre, privat ejendomsret og frie markeder.",
     "Links": [
     ]
@@ -582,7 +578,7 @@
   {
     "Term": "Applikationsspecifikt integreret kredsløb",
     "English": "Application-Specific Integrated Circuit (ASIC)",
-    "Description": "En type hardware specialdesignet til en specifikt brug. Indenfor bitcoin findes der ASICer der bliver benyttet til minedrift.",
+    "Description": "En type hardware specialdesignet til en specifik brug. Inden for Bitcoin findes der ASIC'er, der bliver benyttet til minedrift.",
     "Links": [
     ]
   },
@@ -596,14 +592,14 @@
   {
     "Term": "Bitcoin",
     "English": "Bitcoin",
-    "Description": "Det første decentrale digitale penge-system, lanceret i januar 2009 af en person eller gruppe under pseudonymet Satoshi Nakamoto. Med stort B menes netværket og protokollen, med lille b enheden.",
+    "Description": "Det første decentrale digitale pengesystem, lanceret i januar 2009 af en person eller gruppe under pseudonymet Satoshi Nakamoto. Med stort B menes netværket og protokollen, med lille b enheden.",
     "Links": [
     ]
   },
   {
     "Term": "Blok",
     "English": "Block",
-    "Description": "En samling af transaktionsdata. Når flere blokke kædes sammen i en blokkæde så bliver de permanente og uforanderlige.",
+    "Description": "En samling af transaktionsdata. Når flere blokke kædes sammen i en blokkæde, så bliver de permanente og uforanderlige.",
     "Links": [
     ]
   },
@@ -645,7 +641,7 @@
   {
     "Term": "Sværhedsjustering",
     "English": "Difficulty adjustment",
-    "Description": "En automatisk justering hver 2016 blokke (ca. hver anden uge) af, hvor svært det er at finde en ny blok, så der i gennemsnit går ti minutter mellem blokkene, uanset hvor meget beregningskraft der bruges. Kaldes også vanskelighedsjustering.",
+    "Description": "En automatisk justering hver 2.016 blokke (ca. hver anden uge) af, hvor svært det er at finde en ny blok, så der i gennemsnit går ti minutter mellem blokkene, uanset hvor meget beregningskraft der bruges. Kaldes også vanskelighedsjustering.",
     "Links": [
     ]
   },
@@ -680,7 +676,7 @@
   {
     "Term": "Lag 2",
     "English": "Layer 2",
-    "Description": "En sekundær teknologi eller protokol, der er bygget oven på en eksisterende blokkæde for at øge dens kapacitet eller funktioner. Et eksempel er Lightning netværket.",
+    "Description": "En sekundær teknologi eller protokol, der er bygget oven på en eksisterende blokkæde for at øge dens kapacitet eller funktioner. Et eksempel er Lightning-netværket.",
     "Links": [
     ]
   },
@@ -694,7 +690,7 @@
   {
     "Term": "Bitcoinmaksimalist",
     "English": "Bitcoin maximalist",
-    "Description": "En person, der mener, at Bitcoin er det eneste digitale penge-system, der er værd at bruge, og at andre kryptovalutaer er overflødige eller skadelige.",
+    "Description": "En person, der mener, at Bitcoin er det eneste digitale pengesystem, der er værd at bruge, og at andre kryptovalutaer er overflødige eller skadelige.",
     "Links": [
     ]
   },
@@ -748,13 +744,13 @@
     ]
   },
   {
-    "Term": "Bitcoin hvidbog",
+    "Term": "Bitcoin-hvidbog",
     "English": "Bitcoin White Paper",
     "Description": "Et teknisk dokument skrevet af Satoshi Nakamoto i 2008, der introducerede konceptet og teknologien bag Bitcoin.",
     "Links": [
       {
-        "Title": "Bitcoins hvidbog (engelsk)",
-        "Href": "https://bitcoin.org/bitcoin.pdf"
+        "Title": "Bitcoins hvidbog på dansk (PDF)",
+        "Href": "https://enogtyve.org/pdf/bitcoin_dk.pdf"
       }
     ]
   },
@@ -768,14 +764,14 @@
   {
     "Term": "Offchain",
     "English": "Offchain",
-    "Description": "Henviser til transaktioner og operationer, der sker uden for blokkæden, ofte for at øge hastigheden eller effektiviteten. Disse kan senere verificeres og tilføjes til blokkæden senere efter behov.",
+    "Description": "Henviser til transaktioner og operationer, der sker uden for blokkæden, ofte for at øge hastigheden eller effektiviteten. Disse kan senere verificeres og tilføjes til blokkæden efter behov.",
     "Links": [
     ]
   },
   {
     "Term": "Protokol",
     "English": "Protocol",
-    "Description": "En defineret sæt regler og standarder, der sikrer korrekt kommunikation mellem enheder i et netværk. I sammenhæng med Bitcoin refererer dette til de underliggende regler, der styrer netværket.",
+    "Description": "Et defineret sæt regler og standarder, der sikrer korrekt kommunikation mellem enheder i et netværk. I sammenhæng med Bitcoin refererer dette til de underliggende regler, der styrer netværket.",
     "Links": [
     ]
   },
@@ -819,7 +815,7 @@
  ]
   },
   {
-    "Term": "Thiers lov",
+    "Term": "Thiers' lov",
     "English": "Thiers' law",
     "Description": "Det modsatte af Greshams lov: Når folk frit kan vælge, afviser de de dårlige penge, og de gode penge fortrænger de dårlige. Det sker typisk under hyperinflation, når tvangskursen ikke længere kan håndhæves.",
     "Links": [
@@ -848,7 +844,7 @@
   },
   {
     "Term": "Mikrobetalinger",
-    "English": "Micro payments",
+    "English": "Micropayments",
     "Description": "Meget små betalinger, ofte mindre end en krone. De er upraktiske med kort og bankoverførsler på grund af faste gebyrer, men er mulige med Lightning-netværket, hvor man kan sende helt ned til én satoshi.",
     "Links": [
     ]
@@ -1156,7 +1152,7 @@
   },
   {
     "Term": "Arbejdsdeling",
-    "English": "Division of labour",
+    "English": "Division of labor",
     "Description": "At mennesker specialiserer sig i forskellige opgaver og bytter med hinanden. Det øger produktiviteten og forudsætter gode penge.",
     "Links": [
     ]
