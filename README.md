@@ -21,11 +21,11 @@ Bemærk at ændringer i andre filer automatisk vil blive overskrevet.
 | Aktiv | *Asset* | Noget af værdi ejet af en person eller organisation. |  |
 | Altcoin | *Altcoin* | En anden kryptovaluta end Bitcoin. Forkortelse for "alternative coin". |  |
 | Alternativomkostning | *Opportunity cost* | Værdien af det bedste alternativ, man giver afkald på, når man vælger noget. Kaldes også offeromkostning. |  |
-| Anarko-kapitalisme | *Anarcho capitalism* | En politisk og økonomisk teori, der foreslår afskaffelse af centraliserede stater til fordel for selvstyre, privat ejendomsret og frie markeder. |  |
+| Anarko-kapitalisme | *Anarcho-capitalism* | En politisk og økonomisk teori, der foreslår afskaffelse af centraliserede stater til fordel for selvstyre, privat ejendomsret og frie markeder. |  |
 | Anti-fragilitet | *Anti-fragility* | Et koncept introduceret af Nassim Nicholas Taleb, der beskriver systemer, som ikke kun er resistente over for stress og chok, men som faktisk bliver stærkere under sådanne forhold. |  |
 | Anti-hvidvaskning | *Anti-Money Laundering (AML)* | Lovgivning og procedurer designet til at forhindre kriminelle i at skjule ulovligt opnåede penge. |  |
-| Applikationsspecifikt integreret kredsløb | *Application-Specific Integrated Circuit (ASIC)* | En type hardware specialdesignet til en specifikt brug. Indenfor bitcoin findes der ASICer der bliver benyttet til minedrift. |  |
-| Arbejdsdeling | *Division of labour* | At mennesker specialiserer sig i forskellige opgaver og bytter med hinanden. Det øger produktiviteten og forudsætter gode penge. |  |
+| Applikationsspecifikt integreret kredsløb | *Application-Specific Integrated Circuit (ASIC)* | En type hardware specialdesignet til en specifik brug. Inden for Bitcoin findes der ASIC'er, der bliver benyttet til minedrift. |  |
+| Arbejdsdeling | *Division of labor* | At mennesker specialiserer sig i forskellige opgaver og bytter med hinanden. Det øger produktiviteten og forudsætter gode penge. |  |
 | Bankstormløb | *Bank run* | Når mange kunder samtidig forsøger at hæve deres indskud, fordi de frygter, at banken ikke kan betale. En bank med brøkreserve kan ikke udbetale alle på én gang. |  |
 | Basispenge | *Base money* | Den mest grundlæggende form for penge i et penge- og banksystem, som ikke er et krav på noget andet. I dag er det centralbankens penge (sedler, mønter og bankernes reserver), under en guldstandard var det guld. Kaldes også pengebasen. |  |
 | Bekræftelse | *Confirmation* | En proces, hvor en transaktion gennemgår validering og tilføjes til blokkæden. |  |
@@ -33,16 +33,16 @@ Bemærk at ændringer i andre filer automatisk vil blive overskrevet.
 | Betalingsmiddel | *Medium of exchange* | Den vare der bruges til at bytte for varer og tjenester, dvs. typisk penge. |  |
 | Bevis-for-arbejde | *Proof-of-Work (PoW)* | En metode, hvor minedrivere skal bruge reel beregningskraft og energi på at finde en blok. Det gør det dyrt at omskrive historikken og er grundlaget for Bitcoins sikkerhed. |  |
 | Bevis-for-indsats | *Proof-of-Stake (PoS)* | En konsensusmekanisme, hvor blokproducenter er valgt baseret på deres andel af en kryptovaluta. |  |
-| Bitcoin | *Bitcoin* | Det første decentrale digitale penge-system, lanceret i januar 2009 af en person eller gruppe under pseudonymet Satoshi Nakamoto. Med stort B menes netværket og protokollen, med lille b enheden. |  |
-| Bitcoin hvidbog | *Bitcoin White Paper* | Et teknisk dokument skrevet af Satoshi Nakamoto i 2008, der introducerede konceptet og teknologien bag Bitcoin. | [Bitcoins hvidbog (engelsk)](https://bitcoin.org/bitcoin.pdf) |
+| Bitcoin | *Bitcoin* | Det første decentrale digitale pengesystem, lanceret i januar 2009 af en person eller gruppe under pseudonymet Satoshi Nakamoto. Med stort B menes netværket og protokollen, med lille b enheden. |  |
+| Bitcoin-hvidbog | *Bitcoin White Paper* | Et teknisk dokument skrevet af Satoshi Nakamoto i 2008, der introducerede konceptet og teknologien bag Bitcoin. | [Bitcoins hvidbog på dansk (PDF)](https://enogtyve.org/pdf/bitcoin_dk.pdf) |
 | Bitcoiner | *Bitcoiner* | En person, der bruger, sparer i eller arbejder med Bitcoin og ofte går ind for dens idéer om sunde penge og selvforvaring. |  |
-| Bitcoinmaksimalist | *Bitcoin maximalist* | En person, der mener, at Bitcoin er det eneste digitale penge-system, der er værd at bruge, og at andre kryptovalutaer er overflødige eller skadelige. |  |
+| Bitcoinmaksimalist | *Bitcoin maximalist* | En person, der mener, at Bitcoin er det eneste digitale pengesystem, der er værd at bruge, og at andre kryptovalutaer er overflødige eller skadelige. |  |
 | Bitcoinstandarden | *The Bitcoin Standard* | En bog af Saifedean Ammous, der forklarer økonomiske principper og deres relation til Bitcoin. |  |
 | Blød forgrening | *Soft fork* | En bagudkompatibel stramning af Bitcoins regler: nye blokke er stadig gyldige for knudepunkter, der ikke har opgraderet. SegWit og Taproot blev indført som bløde forgreninger. |  |
-| Blok | *Block* | En samling af transaktionsdata. Når flere blokke kædes sammen i en blokkæde så bliver de permanente og uforanderlige. |  |
+| Blok | *Block* | En samling af transaktionsdata. Når flere blokke kædes sammen i en blokkæde, så bliver de permanente og uforanderlige. |  |
 | Blokbelønning | *Block reward* | Det samlede beløb, en minedriver modtager for at finde en blok: bloktilskuddet plus transaktionsgebyrerne fra blokkens transaktioner. |  |
 | Blokhøjde | *Block height* | Nummeret på en blok, talt fra skabelsesblokken, som har højde 0. Bruges også om højden på den seneste blok i kæden. |  |
-| Blokkæde | *Blockchain* | En distribueret database, hvor Bitcoins transaktioner lagres i blokke, som er kædet sammen og transaktionerne kan derfor ikke senere ændres. |  |
+| Blokkæde | *Blockchain* | En distribueret database, hvor Bitcoins transaktioner lagres i blokke, som er kædet sammen, og transaktionerne kan derfor ikke senere ændres. |  |
 | Blokstørrelseskrigen | *Block Size War* | Striden i Bitcoin-miljøet ca. 2015–2017 om, hvorvidt blokstørrelsen skulle øges. Den endte med SegWit og afspaltningen af Bitcoin Cash og blev en prøve på, at Bitcoins regler ikke kan ændres af store virksomheder og minedrivere mod brugernes vilje. |  |
 | Bloktilskud | *Block subsidy* | De nye bitcoin, der skabes i hver blok og tilfalder minedriveren, der fandt den. Tilskuddet halveres hver 210.000 blokke (ca. hvert fjerde år). |  |
 | Blokudforsker | *Block Explorer* | Et onlineværktøj, der giver mulighed for at se oplysninger om blokke, transaktioner og adresser på Bitcoins netværk. |  |
@@ -54,7 +54,8 @@ Bemærk at ændringer i andre filer automatisk vil blive overskrevet.
 | Cypherpunk | *Cypherpunk* | En bevægelse fokuseret på brug af kryptografi til at skabe privatliv og politisk forandring. Bitcoin udsprang af denne bevægelse. |  |
 | Decentraliseret | *Decentralized* | Et system, hvor beslutningstagning og databehandling spredes over flere punkter eller enheder i stedet for at være centreret på et enkelt sted. |  |
 | Deflation | *Deflation* | Et fald i pengemængden eller i det generelle prisniveau. Faldende priser på grund af øget produktion ses af den østrigske skole som naturligt og godt. |  |
-| Depotforvalter | *Custodial service* | Tjenester, hvor en tredjepart opbevarer og styrer aktiver (f.eks. Bitcoin) på vegne af en bruger. Dermed har brugeren ikke længere fuld kontrol over aktivet. |  |
+| Den østrigske skole | *Austrian economics* | En skole inden for økonomisk tænkning, som vægter den individuelle aktørs rolle, tidspræference, og subjektiv værdi. Det er en skole, der ofte er kritisk over for centralbanker og interventionistisk økonomisk politik. |  |
+| Depotforvalter | *Custodial service* | Tjenester, hvor en tredjepart opbevarer og styrer aktiver (f.eks. bitcoin) på vegne af en bruger. Dermed har brugeren ikke længere fuld kontrol over aktivet. |  |
 | Depression | *Depression* | En langvarig nedgang i økonomisk aktivitet, ofte karakteriseret ved en dyb recession. |  |
 | Digital centralbankvaluta | *Central Bank Digital Currency (CBDC)* | En digital valuta udstedt af en centralbank som en officiel form for penge. |  |
 | Distribueret netværk | *Distributed network* | Et netværk af computere, der arbejder sammen, men opererer uafhængigt af hinanden. |  |
@@ -77,7 +78,7 @@ Bemærk at ændringer i andre filer automatisk vil blive overskrevet.
 | Genstandspenge | *Artifact Money* | En form for penge, der får sin værdi fra det fysiske materiale, det er lavet af, og den kulturelle betydning, det har. Historisk set kunne dette være sjældne skaller, perler, eller specielle sten. |  |
 | Greshams lov | *Gresham's law* | "Dårlige penge fortrænger gode penge": Når staten fastsætter, at to slags penge har samme pålydende værdi, bruger folk de dårligste penge til betalinger og gemmer de bedste. Loven gælder kun, når en tvangskurs håndhæves. |  |
 | Guldstandard | *Gold standard* | Et pengesystem, hvor en valutas værdi er direkte knyttet til guld. |  |
-| Halvering | *Halving* | En begivenhed i Bitcoin-netværket, hvor belønningen for minedrift halveres, hvilket sker omtrent hvert 4. år. |  |
+| Halvering | *Halving* | En begivenhed i Bitcoin-netværket, hvor bloktilskuddet halveres, hvilket sker omtrent hvert 4. år. |  |
 | Hård forgrening | *Hard fork* | En ændring af Bitcoins regler, som ikke er bagudkompatibel: knudepunkter, der ikke opgraderer, afviser de nye blokke. Hvis ikke alle opgraderer, deles kæden i to. |  |
 | Hardwaretegnebog | *Hardware wallet* | En fysisk enhed designet specifikt til at opbevare kryptografiske nøgler sikkert. |  |
 | Hashing | *Hashing* | En proces, der omdanner data af vilkårlig størrelse til en kort værdi af fast længde (en hash). Selv den mindste ændring i input giver en helt anden hash, og man kan ikke regne baglæns. Bitcoin bruger hashing i bevis-for-arbejde, til at kæde blokkene sammen og til at danne adresser ud fra offentlige nøgler. |  |
@@ -100,47 +101,46 @@ Bemærk at ændringer i andre filer automatisk vil blive overskrevet.
 | Konjunkturcyklus | *Boom-and-bust cycle* | En økonomisk cyklus med perioder med hurtig vækst (boom) efterfulgt af tilbagegang (bust). Ifølge den østrigske skole skyldes den især kunstigt lave renter og kreditudvidelse, der fører til fejlinvesteringer. |  |
 | Konsensus | *Consensus* | Måden hvorpå Bitcoin-netværket bliver enige om verificering og bekræftelse af transaktioner. |  |
 | Konsensusregler | *Consensus rules* | De regler, som alle deltagere i et netværk (f.eks. Bitcoin) skal følge for at opretholde netværkets integritet og sikkerhed. |  |
-| Kontanter | *Cash* | Fysiske penge, såsom mønter og sedler, eller bitcoin der tillader direkte, peer-to-peer transaktioner uden behov for en mellemliggende part eller godkendelse. Dets brug er svær at censurere, da det ikke kræver en central autoritet. |  |
+| Kontanter | *Cash* | Fysiske penge, såsom mønter og sedler, eller bitcoin, der tillader direkte peer-to-peer-transaktioner uden behov for en mellemliggende part eller godkendelse. Brugen af dem er svær at censurere, da den ikke kræver en central autoritet. |  |
 | Kryptografi | *Cryptography* | Videnskaben om at sikre kommunikation og information mod uønsket adgang. Kryptografi gør det muligt at omdanne almindelig tekst til krypteret tekst og tilbage igen, og den er fundamentet for sikkerheden i Bitcoin. |  |
 | Kvantitativ lempelse | *Quantitative easing (QE)* | En pengepolitik, hvor centralbanken skaber nye penge og køber obligationer og andre aktiver for at presse renten ned. |  |
 | Kvantitativ stramning | *Quantitative tightening (QT)* | Det modsatte af kvantitativ lempelse: centralbanken mindsker sin beholdning af obligationer og trækker dermed penge ud af økonomien. |  |
 | KYC | *Know Your Customer (KYC)* | Krav om, at finansielle virksomheder skal identificere deres kunder, f.eks. med pas og adresse. Hører sammen med reglerne om anti-hvidvaskning. |  |
-| Lag 2 | *Layer 2* | En sekundær teknologi eller protokol, der er bygget oven på en eksisterende blokkæde for at øge dens kapacitet eller funktioner. Et eksempel er Lightning netværket. |  |
-| Lightning-netværket | *Lightning network* | Et betalingsnetværk bygget oven på Bitcoin, hvor betalinger sendes hurtigt og billigt uden for blokkæden, mens Bitcoin bruges til den endelige afvikling. | [Information om Lightning netværket på enogtyve.org](https://www.enogtyve.org/bitcoin-lightning/) |
+| Lag 2 | *Layer 2* | En sekundær teknologi eller protokol, der er bygget oven på en eksisterende blokkæde for at øge dens kapacitet eller funktioner. Et eksempel er Lightning-netværket. |  |
+| Lightning-netværket | *Lightning network* | Et betalingsnetværk bygget oven på Bitcoin, hvor betalinger sendes hurtigt og billigt uden for blokkæden, mens Bitcoin bruges til den endelige afvikling. | [Information om Lightning-netværket på enogtyve.org](https://enogtyve.org/da/laer-mere/lightning/) |
 | Lovligt betalingsmiddel | *Legal tender* | Penge, som ifølge lov skal accepteres som betaling for gæld og bruges til at betale skatter. |  |
 | Margin | *Margin* | Beløbet af lånte midler, der bruges til at købe eller handle aktiver, hvilket øger både potentiel gevinst og potentiel tab. |  |
 | Marginal nytteværdi | *Marginal utility* | Den værdi en person tillægger at forbruge en ekstra enhed af noget. De fleste vil værdisætte det første og det syvende stykke kage forskelligt. |  |
 | Markedsboble | *Market bubble* | En periode hvor priserne på aktiver stiger langt over deres faktiske værdi. |  |
 | Mempool | *Mempool* | En midlertidig "ventesal" for alle de transaktioner, der venter på at blive bekræftet og tilføjet til blokkæden. Mempoolen giver et overblik over alle transaktioner i netværket der endnu ikke er blevet en del af blokkæden. | [mempool.space - et værktøj til at undersøge Bitcoins mempool og transaktioner](https://mempool.space/) |
-| Mikrobetalinger | *Micro payments* | Meget små betalinger, ofte mindre end en krone. De er upraktiske med kort og bankoverførsler på grund af faste gebyrer, men er mulige med Lightning-netværket, hvor man kan sende helt ned til én satoshi. |  |
-| Minedrift | *Mining* | Processen hvor nye Bitcoins bliver skabt og transaktioner bliver bekræftet på netværket. |  |
+| Mikrobetalinger | *Micropayments* | Meget små betalinger, ofte mindre end en krone. De er upraktiske med kort og bankoverførsler på grund af faste gebyrer, men er mulige med Lightning-netværket, hvor man kan sende helt ned til én satoshi. |  |
+| Minedrift | *Mining* | Processen, hvor nye bitcoin bliver skabt og transaktioner bliver bekræftet på netværket. |  |
 | Minedriftspulje | *Mining pool* | En gruppe minedrivere, der samler deres beregningskraft og deler belønningen efter, hvor meget arbejde hver har bidraget med. Det giver en mere jævn indtægt. |  |
 | Minedriver | *Miner* | En person, gruppe eller firma der udfører minedrift. |  |
 | Moderne monetær teori | *Modern Monetary Theory (MMT)* | En teori om, at en stat, der udsteder sin egen valuta, ikke kan gå fallit og kan finansiere sit forbrug ved at skabe penge, så længe inflationen holdes nede. |  |
-| Modpartsrisiko | *Counter-party risk* | Risikoen for, at en af parterne i en finansiel transaktion vil misligholde eller ikke vil være i stand til at opfylde sine forpligtelser. |  |
-| Modstandsdygtig overfor censur | *Censorship resistance* | Evnen for et system (f.eks. Bitcoin) til at fungere uden at blive forstyrret eller kontrolleret af en central autoritet. |  |
+| Modpartsrisiko | *Counterparty risk* | Risikoen for, at en af parterne i en finansiel transaktion vil misligholde eller ikke vil være i stand til at opfylde sine forpligtelser. |  |
+| Modstandsdygtig over for censur | *Censorship resistance* | Evnen for et system (f.eks. Bitcoin) til at fungere uden at blive forstyrret eller kontrolleret af en central autoritet. |  |
 | Monetær ekspansion | *Monetary expansion* | Når mængden af penge i et økonomisk system øges. |  |
 | Monetær præmie | *Monetary premium* | Den del af et godes værdi, der skyldes, at det bruges som penge eller værdilager, ud over værdien af dets øvrige anvendelser. Guld har en stor monetær præmie, og næsten hele bitcoins værdi er monetær præmie. |  |
 | Moralsk fare | *Moral hazard* | Når nogen tager større risici, fordi andre bærer omkostningerne, hvis det går galt, f.eks. banker, der forventer en redningspakke. |  |
 | Multisignatur | *Multisignature (Multisig)* | En type Bitcoin-tegnebog, der kræver godkendelse fra flere parter for at udføre en transaktion. Dette kan øge sikkerheden. |  |
 | Nash-ligevægt | *Nash equilibrium* | Et begreb fra spilteori: en situation, hvor ingen spiller kan opnå en fordel ved alene at ændre sin strategi. Det bruges om, at et samfund kan samle sig om ét værdilager, fordi ingen har fordel af at skifte væk fra det, når alle andre bruger det. |  |
 | Nonce | *Nonce* | Et tal i blokhovedet, som minedrivere ændrer igen og igen, indtil blokkens hash er lav nok til at opfylde sværhedskravet. |  |
-| Nostr | *Nostr* | Nostr er en åben protokol, der ligesom Bitcoin bygger på par af offentlige og private nøgler. Nostr kan bl.a. bruges til at lave decentrale sociale medier, som ingen enkelt server eller virksomhed kontrollerer. | [Information om Nostr på enogtyve.org](https://www.enogtyve.org/nostr/)  [Nostr.com](https://nostr.com/) |
-| Offchain | *Offchain* | Henviser til transaktioner og operationer, der sker uden for blokkæden, ofte for at øge hastigheden eller effektiviteten. Disse kan senere verificeres og tilføjes til blokkæden senere efter behov. |  |
+| Nostr | *Nostr* | Nostr er en åben protokol, der ligesom Bitcoin bygger på par af offentlige og private nøgler. Nostr kan bl.a. bruges til at lave decentrale sociale medier, som ingen enkelt server eller virksomhed kontrollerer. | [Nostr.com](https://nostr.com/) |
+| Offchain | *Offchain* | Henviser til transaktioner og operationer, der sker uden for blokkæden, ofte for at øge hastigheden eller effektiviteten. Disse kan senere verificeres og tilføjes til blokkæden efter behov. |  |
 | Offentlig nøgle | *Public key* | En kode, der er udledt af en privat nøgle, og som bitcoin kan låses til. Den kan deles uden risiko, fordi man ikke kan regne den private nøgle ud fra den. |  |
-| Offline opbevaring | *Cold storage* | En sikkerhedsmetode til opbevaring af Bitcoin offline, væk fra potentielle internettets trusler. |  |
+| Offline opbevaring | *Cold storage* | En sikkerhedsmetode til opbevaring af bitcoin offline, væk fra potentielle trusler fra internettet. |  |
 | Økonomisk udregning | *Economic calculation* | Brugen af markedspriser til at beslutte, hvad og hvor meget der skal produceres og hvordan. Ludwig von Mises viste, at socialisme ikke kan udføre økonomisk udregning, fordi der ikke findes markedspriser på produktionsmidler. |  |
 | Ombyttelighed | *Fungibility* | Egenskaben, at hver enhed af et gode kan erstattes af en anden enhed af samme slags. En krone er lige så god som en anden krone. Gode penge skal være ombyttelige. |  |
 | Onchain | *Onchain* | Henviser til transaktioner og andre operationer, der finder sted direkte på blokkæden og dermed forbliver der permanent. |  |
 | Onchain-analyse | *Onchain analysis* | Undersøgelse af transaktionsdata direkte på blokkæden for at forstå mønstre, adfærd og tendenser. |  |
-| Østrigske Økonomiske Skole | *Austrian economics* | En skole inden for økonomisk tænkning, som vægter den individuelle aktørs rolle, tidspræference, og subjektiv værdi. Det er en skole, der ofte er kritisk over for centralbanker og interventionistisk økonomisk politik. |  |
-| Peer-to-peer netværk (P2P) | *Peer-to-peer network* | Et decentraliseret netværk, hvor to parter kan interagere direkte uden en mellemliggende tredjepart. |  |
+| Peer-to-peer-netværk (P2P) | *Peer-to-peer network* | Et decentraliseret netværk, hvor to parter kan interagere direkte uden en mellemliggende tredjepart. |  |
 | Pengemængde | *Money supply* | Den samlede mængde penge tilgængelig i en økonomi på et bestemt tidspunkt. |  |
 | Pengemultiplikatoreffekt | *Money multiplier effect* | Den måde, hvorpå banker i et brøkreservebankvæsen skaber nye penge ved at låne indlån ud igen, så pengemængden bliver et multiplum af basispengene. |  |
 | Phillipskurven | *Phillips curve* | En påstået sammenhæng mellem lav arbejdsløshed og høj inflation. Sammenhængen brød sammen i 1970'erne, hvor begge dele var høje på samme tid. |  |
 | Praxeologi | *Praxeology* | Læren om menneskelig handling, som Ludwig von Mises udviklede som grundlag for den østrigske skole. Den udleder økonomiske love logisk ud fra, at mennesker handler målrettet. |  |
 | Privat nøgle | *Private key* | En hemmelig kode, som tillader en bruger at bruge sine bitcoin. |  |
-| Protokol | *Protocol* | En defineret sæt regler og standarder, der sikrer korrekt kommunikation mellem enheder i et netværk. I sammenhæng med Bitcoin refererer dette til de underliggende regler, der styrer netværket. |  |
+| Protokol | *Protocol* | Et defineret sæt regler og standarder, der sikrer korrekt kommunikation mellem enheder i et netværk. I sammenhæng med Bitcoin refererer dette til de underliggende regler, der styrer netværket. |  |
 | Pseudonym | *Pseudonym* | Et opdigtet navn, som en person bruger i stedet for sit rigtige navn, som Satoshi Nakamoto. Bitcoin er pseudonymt: adresser er ikke knyttet til navne, men alle transaktioner er offentlige og kan ofte spores. |  |
 | Råvarer | *Commodities* | Grundlæggende varer, der kan købes og sælges, ofte brugt som input i fremstillingen af andre varer eller tjenesteydelser. |  |
 | Redningspakke | *Bailout* | Når stat eller centralbank redder banker eller virksomheder fra konkurs med offentlige penge eller nyskabte penge. |  |
@@ -160,12 +160,12 @@ Bemærk at ændringer i andre filer automatisk vil blive overskrevet.
 | Stærke penge | *Hard money* | Penge, hvis mængde det er svært at udvide, fordi ny produktion er lille i forhold til den eksisterende mængde. Kaldes også hårde penge. |  |
 | Stigende marked | *Bull market* | En periode med stigende priser for et aktiv. Kaldes også bull market. |  |
 | Subjektiv værditeori | *Subjective theory of value* | Teorien om, at et godes værdi ikke ligger i godet selv eller i arbejdet bag det, men i den enkeltes vurdering af, hvor nyttigt det er for ham. |  |
-| Sværhedsjustering | *Difficulty adjustment* | En automatisk justering hver 2016 blokke (ca. hver anden uge) af, hvor svært det er at finde en ny blok, så der i gennemsnit går ti minutter mellem blokkene, uanset hvor meget beregningskraft der bruges. Kaldes også vanskelighedsjustering. |  |
+| Sværhedsjustering | *Difficulty adjustment* | En automatisk justering hver 2.016 blokke (ca. hver anden uge) af, hvor svært det er at finde en ny blok, så der i gennemsnit går ti minutter mellem blokkene, uanset hvor meget beregningskraft der bruges. Kaldes også vanskelighedsjustering. |  |
 | Svage penge | *Soft money* | Penge, hvis mængde er let at øge, og som derfor mister købekraft over tid. Det modsatte af stærke penge. |  |
 | Taproot | *Taproot* | En opgradering af Bitcoin fra 2021, indført som blød forgrening, med Schnorr-signaturer. Den gør komplekse betingelser som multisignatur billigere og mere private, fordi de kan ligne almindelige betalinger. |  |
 | Tegnebog | *Wallet* | Et program eller en enhed, der opbevarer dine nøgler. Selve dine bitcoin ligger ikke i tegnebogen, men er registreret på blokkæden, og nøglerne bestemmer, hvem der kan bruge dem. |  |
-| Tegnebogsadresser | *Wallet addresses* | En adresse Bitcoin kan sendes til. Adressen er pseudonym og offentlig. |  |
-| Thiers lov | *Thiers' law* | Det modsatte af Greshams lov: Når folk frit kan vælge, afviser de de dårlige penge, og de gode penge fortrænger de dårlige. Det sker typisk under hyperinflation, når tvangskursen ikke længere kan håndhæves. |  |
+| Tegnebogsadresser | *Wallet addresses* | En adresse, som bitcoin kan sendes til. Adressen er pseudonym og offentlig. |  |
+| Thiers' lov | *Thiers' law* | Det modsatte af Greshams lov: Når folk frit kan vælge, afviser de de dårlige penge, og de gode penge fortrænger de dårlige. Det sker typisk under hyperinflation, når tvangskursen ikke længere kan håndhæves. |  |
 | Tidskæde | *Timechain* | Satoshi Nakamotos oprindelige betegnelse for blokkæden. Ordet understreger, at blokkæden er et tidsstempel, der fastlægger rækkefølgen af transaktioner. |  |
 | Tidslås | *Timelock* | En betingelse, der gør, at bitcoin først kan bruges efter et bestemt tidspunkt eller en bestemt blokhøjde. Bruges bl.a. i Lightning-netværket og arveplaner. |  |
 | Tidspræference | *Time preference* | Hvor meget en person værdisætter en belønning nu, sammenlignet med en belønning i fremtiden. En person med en høj tidspræference vil være villig til at optage et lån med høje renter, mens en person med en lav tidspræference kun vil låne penge til en lav rente. |  |
@@ -179,6 +179,6 @@ Bemærk at ændringer i andre filer automatisk vil blive overskrevet.
 | UTXO | *Unspent Transaction Output (UTXO)* | En del af transaktionen, der ikke er blevet brugt og kan anvendes i en fremtidig transaktion i Bitcoin. |  |
 | Værdiforringelse | *Debasement* | At pengenes værdi forringes, historisk ved at blande uædle metaller i mønterne og i dag ved at øge pengemængden. Kaldes også devaluering. |  |
 | Værdilager | *Store of value* | Noget, der beholder sin værdi over tid og kan bruges til at gemme rigdom. |  |
-| Værdipapirer | *Securities* | Finansielle instrumenter, der repræsenterer ejerskab (aktier), en gældsaftale (obligationer) eller ejerrettigheder (optioner). |  |
+| Værdipapirer | *Securities* | Finansielle instrumenter, der repræsenterer ejerskab (aktier), en gældsaftale (obligationer) eller retten til at købe eller sælge noget til en fastsat pris (optioner). |  |
 | Valuta | *Currency* | Et betalingsmiddel, der er almindeligt accepteret i bytte for varer og tjenester. |  |
 | Varepenge | *Commodity money* | Penge, der består af en vare med værdi i sig selv, f.eks. guld, sølv eller salt. |  |
